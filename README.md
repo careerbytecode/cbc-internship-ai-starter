@@ -16,5 +16,6 @@ Run every script from this folder, for example `python day-01/...`.
 - `data/sms.csv`
 - `data/faq.csv`
 - `data/notes.txt`
+- `make_my_data.py`
 
 CareerByteCode Team

@@ -26,10 +26,11 @@ What I learned: ...
 5. Change name and goal to yours.
 6. Run it from the repo folder: `python day-01/hello.py`. Colab: `!python day-01/hello.py`.
 7. Read what it prints. No red error? Good. Take a screenshot of the output (Windows: Win + Shift + S, Mac: Cmd + Shift + 4) and save it as `output_day1.png`.
-8. Finish `day-01/README.md`: 3 short lines (what you built, what it printed, one thing you learned). Save the screenshot in the same folder as `output_day1.png` and add the line `![output](output_day1.png)`.
-9. Save it on GitHub: `git add .` then `git commit -m "Day 1: Set up Python, Colab and GitHub"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
-10. Open https://github.com/<your-username>/cbc-internship-ai/tree/main/day-01 and check your files are there. Copy that address, paste it in the Day 1 box below and press Send. Day 2 opens at once.
-11. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-ai` first. Still stuck: ask in the class Q&A with a screenshot.
+8. Make YOUR practice data: in the top folder of your repo run `python make_my_data.py` your set number (it is in your classroom) (in Colab: !`python make_my_data.py` your set number (it is in your classroom)). It fills data/ with the numbers of your set, so your answers are your own.
+9. Finish `day-01/README.md`: 3 short lines (what you built, what it printed, one thing you learned) plus your answers to the steps above. Save the screenshot in the same folder as `output_day1.png` and add the line `![output](output_day1.png)`.
+10. Save it on GitHub: `git add .` then `git commit -m "Day 1: Set up Python, Colab and GitHub"` then `git push`. (No Git on this computer? On your repo page press Add file > Upload files, drop the files into the right folder and press Commit changes.)
+11. Open https://github.com/<your-username>/cbc-internship-ai/tree/main/day-01 and check your files are there. Copy that address, paste it in the Day 1 box below and press Send. Day 2 opens at once.
+12. Stuck? `ModuleNotFoundError` = run `pip install -r requirements.txt`. `python: command not found` = use `python3`. `No such file or directory` / `FileNotFoundError` = you are not in the repo folder: run `cd cbc-internship-ai` first. Still stuck: ask in the class Q&A with a screenshot.
 
 ## Task
 Make your repo from the starter, add your name and goal to README.md, and push day-01/hello.py that prints your name, today's date and your Python version.
